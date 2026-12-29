@@ -1,1 +1,35 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/unbounded';
+@import '@fontsource-variable/figtree';
+
+@theme {
+	--font-sans: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Unbounded Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Registered as colors so the whole scene can cross-fade between inputs. */
+@property --field {
+	syntax: '<color>';
+	inherits: true;
+	initial-value: #ff6b4a;
+}
+@property --blob-0 {
+	syntax: '<color>';
+	inherits: true;
+	initial-value: transparent;
+}
+@property --blob-1 {
+	syntax: '<color>';
+	inherits: true;
+	initial-value: transparent;
+}
+@property --blob-2 {
+	syntax: '<color>';
+	inherits: true;
+	initial-value: transparent;
+}
+@property --blob-3 {
+	syntax: '<color>';
+	inherits: true;
+	initial-value: transparent;
+}
