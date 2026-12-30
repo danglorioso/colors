@@ -1,6 +1,19 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/unbounded';
-@import '@fontsource-variable/figtree';
+
+/* Preloaded in +layout.svelte. `block` holds text back for a moment rather than
+   flashing a fallback font first. */
+@font-face {
+	font-family: 'Unbounded Variable';
+	font-weight: 200 900;
+	font-display: block;
+	src: url('@fontsource-variable/unbounded/files/unbounded-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Figtree Variable';
+	font-weight: 300 900;
+	font-display: block;
+	src: url('@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2') format('woff2');
+}
 
 @theme {
 	--font-sans: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
